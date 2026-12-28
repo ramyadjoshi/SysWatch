@@ -35,6 +35,18 @@ Instead of only displaying CPU/RAM numbers, SysWatch explains:
 
 ---
 
+## Project Demo & Walkthrough
+
+Want to see SysWatch in action?
+
+Watch the complete project walkthrough to explore its dashboard, real-time system monitoring, historical performance analytics, anomaly detection, AI-assisted diagnostics, and automated system health reporting.
+
+**Watch the video:** [SysWatch – Complete Project Demonstration](https://www.youtube.com/watch?v=gqJcRFDgTn0&t=5s)
+
+The demonstration covers the application's key features, workflow, and practical implementation.
+
+---
+
 # ✨ Core Features
 
 <div align="center">
